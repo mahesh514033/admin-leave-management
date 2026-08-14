@@ -1,0 +1,22 @@
+export const leaveSettings = [
+  {
+    id: 1,
+    leavePlan: "Maternity Leave",
+    duration: 60,
+    recall: "No",
+  },
+
+  {
+    id: 2,
+    leavePlan: "Sick Leave",
+    duration: 14,
+    recall: "Yes",
+  },
+
+  {
+    id: 3,
+    leavePlan: "Annual Leave",
+    duration: 30,
+    recall: "No",
+  },
+];
